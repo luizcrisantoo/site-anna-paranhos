@@ -1,0 +1,33 @@
+/* Paleta do consultório da Dra. Anna Paula Paranhos (madeira cacau, papel de parede areia, logo prata) */
+:root {
+  --brand: #7a5f4c;
+  --brand-strong: #5e4535;   /* botões: contraste AA com branco */
+  --brand-deep: #4a372b;
+  --gold: #ead9c4;           /* destaque em fundo escuro */
+  --accent: #b59a80;
+  --wine: #33251c;           /* títulos */
+  --wine-deep: #241a14;
+
+  --bg-1: #fbf8f5;
+  --bg-2: #f3ece5;
+  --bg-3: #e8ddd2;
+  --bg-4: #5e4535;
+  --bg-5: #503a2d;
+  --bg-6: #443126;
+  --bg-7: #2c2019;
+
+  --text: #2b221c;
+  --text-muted: #5c4f45;
+  --text-on-dark: #faf6f2;
+  --text-on-dark-muted: #e6dbd0;
+  --line: #e6ddd4;
+
+  --font-title: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius: 18px;
+  --radius-lg: 28px;
+  --shadow: 0 10px 30px rgba(51, 37, 28, .12);
+  --container: 1160px;
+  --section-y: clamp(44px, 5vw, 68px);
+}
